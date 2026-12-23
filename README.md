@@ -139,3 +139,7 @@ Consulte [docs/STORE_RELEASE_CHECKLIST.md](docs/STORE_RELEASE_CHECKLIST.md) ante
 - Coordenadas vetoriais em `auriponto-ear-v3` são aproximações anatômicas educacionais e devem passar por calibração final com especialistas antes do uso assistencial.
 - O protocolo `Protocolo em Revisão (Condições Crônicas)` aguarda aprovação clínica formal.
 - Antes de armazenar dados reais de pacientes em produção, configurar projeto Supabase dedicado, SSL/TLS, backups, política de retenção, DPO/encarregado LGPD e revisão jurídica.
+
+## Licença
+
+Todos os direitos reservados. O código está público só para consulta: veja [LICENSE](LICENSE) e [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
