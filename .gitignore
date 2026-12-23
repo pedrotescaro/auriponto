@@ -30,8 +30,21 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
-.env*.local
+# Chaves e variáveis de ambiente: nada disso vai para o repositório
+.env
+.env.*
+!.env.example
+*.keystore
+google-services.json
+GoogleService-Info.plist
+*service-account*.json
+credentials.json
+.claude/settings.local.json
+
+# Arquivos gerados
+*.apk
+*.aab
+*.ipa
 
 # typescript
 *.tsbuildinfo
@@ -39,3 +52,6 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Local screenshots from UI checks
+.impeccable/review/

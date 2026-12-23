@@ -1,0 +1,881 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T18:55:30.3439716Z",
+  "title": "Design System: Auriponto",
+  "extensions": {
+    "colorMeta": {
+      "forest": {
+        "role": "primary",
+        "displayName": "Verde-floresta",
+        "tonalRamp": [
+          "oklch(15% 0.0407 169.6)",
+          "oklch(26% 0.0407 169.6)",
+          "oklch(38% 0.0407 169.6)",
+          "oklch(49% 0.0407 169.6)",
+          "oklch(61% 0.0407 169.6)",
+          "oklch(72% 0.0407 169.6)",
+          "oklch(84% 0.0407 169.6)",
+          "oklch(95% 0.0407 169.6)"
+        ]
+      },
+      "sage": {
+        "role": "primary",
+        "displayName": "Verde-oliva",
+        "tonalRamp": [
+          "oklch(15% 0.1205 135.3)",
+          "oklch(26% 0.1205 135.3)",
+          "oklch(38% 0.1205 135.3)",
+          "oklch(49% 0.1205 135.3)",
+          "oklch(61% 0.1205 135.3)",
+          "oklch(72% 0.1205 135.3)",
+          "oklch(84% 0.1205 135.3)",
+          "oklch(95% 0.1205 135.3)"
+        ]
+      },
+      "sageSoft": {
+        "role": "primary",
+        "displayName": "Folha clara",
+        "tonalRamp": [
+          "oklch(15% 0.0370 123.7)",
+          "oklch(26% 0.0370 123.7)",
+          "oklch(38% 0.0370 123.7)",
+          "oklch(49% 0.0370 123.7)",
+          "oklch(61% 0.0370 123.7)",
+          "oklch(72% 0.0370 123.7)",
+          "oklch(84% 0.0370 123.7)",
+          "oklch(95% 0.0370 123.7)"
+        ]
+      },
+      "lime": {
+        "role": "secondary",
+        "displayName": "Lima",
+        "tonalRamp": [
+          "oklch(15% 0.1990 127.2)",
+          "oklch(26% 0.1990 127.2)",
+          "oklch(38% 0.1990 127.2)",
+          "oklch(49% 0.1990 127.2)",
+          "oklch(61% 0.1990 127.2)",
+          "oklch(72% 0.1990 127.2)",
+          "oklch(84% 0.1990 127.2)",
+          "oklch(95% 0.1990 127.2)"
+        ]
+      },
+      "ink": {
+        "role": "secondary",
+        "displayName": "Tinta sobre lima",
+        "tonalRamp": [
+          "oklch(15% 0.0314 163.8)",
+          "oklch(26% 0.0314 163.8)",
+          "oklch(38% 0.0314 163.8)",
+          "oklch(49% 0.0314 163.8)",
+          "oklch(61% 0.0314 163.8)",
+          "oklch(72% 0.0314 163.8)",
+          "oklch(84% 0.0314 163.8)",
+          "oklch(95% 0.0314 163.8)"
+        ]
+      },
+      "champagneSoft": {
+        "role": "secondary",
+        "displayName": "Palha",
+        "tonalRamp": [
+          "oklch(15% 0.0549 92.5)",
+          "oklch(26% 0.0549 92.5)",
+          "oklch(38% 0.0549 92.5)",
+          "oklch(49% 0.0549 92.5)",
+          "oklch(61% 0.0549 92.5)",
+          "oklch(72% 0.0549 92.5)",
+          "oklch(84% 0.0549 92.5)",
+          "oklch(95% 0.0549 92.5)"
+        ]
+      },
+      "pointSurface": {
+        "role": "tertiary",
+        "displayName": "Azul de superfície",
+        "tonalRamp": [
+          "oklch(15% 0.1388 254.1)",
+          "oklch(26% 0.1388 254.1)",
+          "oklch(38% 0.1388 254.1)",
+          "oklch(49% 0.1388 254.1)",
+          "oklch(61% 0.1388 254.1)",
+          "oklch(72% 0.1388 254.1)",
+          "oklch(84% 0.1388 254.1)",
+          "oklch(95% 0.1388 254.1)"
+        ]
+      },
+      "pointHidden": {
+        "role": "tertiary",
+        "displayName": "Violeta de projeção",
+        "tonalRamp": [
+          "oklch(15% 0.1423 302.8)",
+          "oklch(26% 0.1423 302.8)",
+          "oklch(38% 0.1423 302.8)",
+          "oklch(49% 0.1423 302.8)",
+          "oklch(61% 0.1423 302.8)",
+          "oklch(72% 0.1423 302.8)",
+          "oklch(84% 0.1423 302.8)",
+          "oklch(95% 0.1423 302.8)"
+        ]
+      },
+      "pointPending": {
+        "role": "tertiary",
+        "displayName": "Âmbar de revisão",
+        "tonalRamp": [
+          "oklch(15% 0.1376 46.9)",
+          "oklch(26% 0.1376 46.9)",
+          "oklch(38% 0.1376 46.9)",
+          "oklch(49% 0.1376 46.9)",
+          "oklch(61% 0.1376 46.9)",
+          "oklch(72% 0.1376 46.9)",
+          "oklch(84% 0.1376 46.9)",
+          "oklch(95% 0.1376 46.9)"
+        ]
+      },
+      "pointSelected": {
+        "role": "tertiary",
+        "displayName": "Verde de seleção",
+        "tonalRamp": [
+          "oklch(15% 0.0431 162.1)",
+          "oklch(26% 0.0431 162.1)",
+          "oklch(38% 0.0431 162.1)",
+          "oklch(49% 0.0431 162.1)",
+          "oklch(61% 0.0431 162.1)",
+          "oklch(72% 0.0431 162.1)",
+          "oklch(84% 0.0431 162.1)",
+          "oklch(95% 0.0431 162.1)"
+        ]
+      },
+      "success": {
+        "role": "tertiary",
+        "displayName": "Confirmação",
+        "tonalRamp": [
+          "oklch(15% 0.0852 158.4)",
+          "oklch(26% 0.0852 158.4)",
+          "oklch(38% 0.0852 158.4)",
+          "oklch(49% 0.0852 158.4)",
+          "oklch(61% 0.0852 158.4)",
+          "oklch(72% 0.0852 158.4)",
+          "oklch(84% 0.0852 158.4)",
+          "oklch(95% 0.0852 158.4)"
+        ]
+      },
+      "successSoft": {
+        "role": "tertiary",
+        "displayName": "Fundo de confirmação",
+        "tonalRamp": [
+          "oklch(15% 0.0166 162.7)",
+          "oklch(26% 0.0166 162.7)",
+          "oklch(38% 0.0166 162.7)",
+          "oklch(49% 0.0166 162.7)",
+          "oklch(61% 0.0166 162.7)",
+          "oklch(72% 0.0166 162.7)",
+          "oklch(84% 0.0166 162.7)",
+          "oklch(95% 0.0166 162.7)"
+        ]
+      },
+      "warning": {
+        "role": "tertiary",
+        "displayName": "Aviso",
+        "tonalRamp": [
+          "oklch(15% 0.1021 67.0)",
+          "oklch(26% 0.1021 67.0)",
+          "oklch(38% 0.1021 67.0)",
+          "oklch(49% 0.1021 67.0)",
+          "oklch(61% 0.1021 67.0)",
+          "oklch(72% 0.1021 67.0)",
+          "oklch(84% 0.1021 67.0)",
+          "oklch(95% 0.1021 67.0)"
+        ]
+      },
+      "warningSoft": {
+        "role": "tertiary",
+        "displayName": "Fundo de aviso",
+        "tonalRamp": [
+          "oklch(15% 0.0285 84.6)",
+          "oklch(26% 0.0285 84.6)",
+          "oklch(38% 0.0285 84.6)",
+          "oklch(49% 0.0285 84.6)",
+          "oklch(61% 0.0285 84.6)",
+          "oklch(72% 0.0285 84.6)",
+          "oklch(84% 0.0285 84.6)",
+          "oklch(95% 0.0285 84.6)"
+        ]
+      },
+      "danger": {
+        "role": "tertiary",
+        "displayName": "Erro ou risco",
+        "tonalRamp": [
+          "oklch(15% 0.1428 23.8)",
+          "oklch(26% 0.1428 23.8)",
+          "oklch(38% 0.1428 23.8)",
+          "oklch(49% 0.1428 23.8)",
+          "oklch(61% 0.1428 23.8)",
+          "oklch(72% 0.1428 23.8)",
+          "oklch(84% 0.1428 23.8)",
+          "oklch(95% 0.1428 23.8)"
+        ]
+      },
+      "dangerSoft": {
+        "role": "tertiary",
+        "displayName": "Fundo de erro",
+        "tonalRamp": [
+          "oklch(15% 0.0208 17.5)",
+          "oklch(26% 0.0208 17.5)",
+          "oklch(38% 0.0208 17.5)",
+          "oklch(49% 0.0208 17.5)",
+          "oklch(61% 0.0208 17.5)",
+          "oklch(72% 0.0208 17.5)",
+          "oklch(84% 0.0208 17.5)",
+          "oklch(95% 0.0208 17.5)"
+        ]
+      },
+      "info": {
+        "role": "tertiary",
+        "displayName": "Informação",
+        "tonalRamp": [
+          "oklch(15% 0.0545 228.1)",
+          "oklch(26% 0.0545 228.1)",
+          "oklch(38% 0.0545 228.1)",
+          "oklch(49% 0.0545 228.1)",
+          "oklch(61% 0.0545 228.1)",
+          "oklch(72% 0.0545 228.1)",
+          "oklch(84% 0.0545 228.1)",
+          "oklch(95% 0.0545 228.1)"
+        ]
+      },
+      "infoSoft": {
+        "role": "tertiary",
+        "displayName": "Fundo de informação",
+        "tonalRamp": [
+          "oklch(15% 0.0120 223.5)",
+          "oklch(26% 0.0120 223.5)",
+          "oklch(38% 0.0120 223.5)",
+          "oklch(49% 0.0120 223.5)",
+          "oklch(61% 0.0120 223.5)",
+          "oklch(72% 0.0120 223.5)",
+          "oklch(84% 0.0120 223.5)",
+          "oklch(95% 0.0120 223.5)"
+        ]
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Cinza de fundo",
+        "tonalRamp": [
+          "oklch(15% 0.0045 134.8)",
+          "oklch(26% 0.0045 134.8)",
+          "oklch(38% 0.0045 134.8)",
+          "oklch(49% 0.0045 134.8)",
+          "oklch(61% 0.0045 134.8)",
+          "oklch(72% 0.0045 134.8)",
+          "oklch(84% 0.0045 134.8)",
+          "oklch(95% 0.0045 134.8)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Superfície",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0)",
+          "oklch(26% 0.0000 0)",
+          "oklch(38% 0.0000 0)",
+          "oklch(49% 0.0000 0)",
+          "oklch(61% 0.0000 0)",
+          "oklch(72% 0.0000 0)",
+          "oklch(84% 0.0000 0)",
+          "oklch(95% 0.0000 0)"
+        ]
+      },
+      "surfaceMuted": {
+        "role": "neutral",
+        "displayName": "Superfície secundária",
+        "tonalRamp": [
+          "oklch(15% 0.0079 139.4)",
+          "oklch(26% 0.0079 139.4)",
+          "oklch(38% 0.0079 139.4)",
+          "oklch(49% 0.0079 139.4)",
+          "oklch(61% 0.0079 139.4)",
+          "oklch(72% 0.0079 139.4)",
+          "oklch(84% 0.0079 139.4)",
+          "oklch(95% 0.0079 139.4)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Texto principal",
+        "tonalRamp": [
+          "oklch(15% 0.0256 165.1)",
+          "oklch(26% 0.0256 165.1)",
+          "oklch(38% 0.0256 165.1)",
+          "oklch(49% 0.0256 165.1)",
+          "oklch(61% 0.0256 165.1)",
+          "oklch(72% 0.0256 165.1)",
+          "oklch(84% 0.0256 165.1)",
+          "oklch(95% 0.0256 165.1)"
+        ]
+      },
+      "textSecondary": {
+        "role": "neutral",
+        "displayName": "Texto de apoio",
+        "tonalRamp": [
+          "oklch(15% 0.0259 166.3)",
+          "oklch(26% 0.0259 166.3)",
+          "oklch(38% 0.0259 166.3)",
+          "oklch(49% 0.0259 166.3)",
+          "oklch(61% 0.0259 166.3)",
+          "oklch(72% 0.0259 166.3)",
+          "oklch(84% 0.0259 166.3)",
+          "oklch(95% 0.0259 166.3)"
+        ]
+      },
+      "textMuted": {
+        "role": "neutral",
+        "displayName": "Legenda",
+        "tonalRamp": [
+          "oklch(15% 0.0230 163.9)",
+          "oklch(26% 0.0230 163.9)",
+          "oklch(38% 0.0230 163.9)",
+          "oklch(49% 0.0230 163.9)",
+          "oklch(61% 0.0230 163.9)",
+          "oklch(72% 0.0230 163.9)",
+          "oklch(84% 0.0230 163.9)",
+          "oklch(95% 0.0230 163.9)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Divisor",
+        "tonalRamp": [
+          "oklch(15% 0.0085 145.5)",
+          "oklch(26% 0.0085 145.5)",
+          "oklch(38% 0.0085 145.5)",
+          "oklch(49% 0.0085 145.5)",
+          "oklch(61% 0.0085 145.5)",
+          "oklch(72% 0.0085 145.5)",
+          "oklch(84% 0.0085 145.5)",
+          "oklch(95% 0.0085 145.5)"
+        ]
+      },
+      "borderStrong": {
+        "role": "neutral",
+        "displayName": "Contorno forte",
+        "tonalRamp": [
+          "oklch(15% 0.0153 151.7)",
+          "oklch(26% 0.0153 151.7)",
+          "oklch(38% 0.0153 151.7)",
+          "oklch(49% 0.0153 151.7)",
+          "oklch(61% 0.0153 151.7)",
+          "oklch(72% 0.0153 151.7)",
+          "oklch(84% 0.0153 151.7)",
+          "oklch(95% 0.0153 151.7)"
+        ]
+      },
+      "dark-headerBg": {
+        "role": "primary",
+        "displayName": "Grafite do cabeçalho",
+        "tonalRamp": [
+          "oklch(15% 0.0059 285.9)",
+          "oklch(26% 0.0059 285.9)",
+          "oklch(38% 0.0059 285.9)",
+          "oklch(49% 0.0059 285.9)",
+          "oklch(61% 0.0059 285.9)",
+          "oklch(72% 0.0059 285.9)",
+          "oklch(84% 0.0059 285.9)",
+          "oklch(95% 0.0059 285.9)"
+        ]
+      },
+      "dark-sage": {
+        "role": "primary",
+        "displayName": "Lima no escuro",
+        "tonalRamp": [
+          "oklch(15% 0.2069 126.6)",
+          "oklch(26% 0.2069 126.6)",
+          "oklch(38% 0.2069 126.6)",
+          "oklch(49% 0.2069 126.6)",
+          "oklch(61% 0.2069 126.6)",
+          "oklch(72% 0.2069 126.6)",
+          "oklch(84% 0.2069 126.6)",
+          "oklch(95% 0.2069 126.6)"
+        ]
+      },
+      "dark-sageSoft": {
+        "role": "primary",
+        "displayName": "Grafite de campo",
+        "tonalRamp": [
+          "oklch(15% 0.0075 285.9)",
+          "oklch(26% 0.0075 285.9)",
+          "oklch(38% 0.0075 285.9)",
+          "oklch(49% 0.0075 285.9)",
+          "oklch(61% 0.0075 285.9)",
+          "oklch(72% 0.0075 285.9)",
+          "oklch(84% 0.0075 285.9)",
+          "oklch(95% 0.0075 285.9)"
+        ]
+      },
+      "dark-forestText": {
+        "role": "primary",
+        "displayName": "Texto de título",
+        "tonalRamp": [
+          "oklch(15% 0.0013 286.4)",
+          "oklch(26% 0.0013 286.4)",
+          "oklch(38% 0.0013 286.4)",
+          "oklch(49% 0.0013 286.4)",
+          "oklch(61% 0.0013 286.4)",
+          "oklch(72% 0.0013 286.4)",
+          "oklch(84% 0.0013 286.4)",
+          "oklch(95% 0.0013 286.4)"
+        ]
+      },
+      "dark-background": {
+        "role": "neutral",
+        "displayName": "Fundo grafite",
+        "tonalRamp": [
+          "oklch(15% 0.0042 285.9)",
+          "oklch(26% 0.0042 285.9)",
+          "oklch(38% 0.0042 285.9)",
+          "oklch(49% 0.0042 285.9)",
+          "oklch(61% 0.0042 285.9)",
+          "oklch(72% 0.0042 285.9)",
+          "oklch(84% 0.0042 285.9)",
+          "oklch(95% 0.0042 285.9)"
+        ]
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "Cartão grafite",
+        "tonalRamp": [
+          "oklch(15% 0.0059 285.9)",
+          "oklch(26% 0.0059 285.9)",
+          "oklch(38% 0.0059 285.9)",
+          "oklch(49% 0.0059 285.9)",
+          "oklch(61% 0.0059 285.9)",
+          "oklch(72% 0.0059 285.9)",
+          "oklch(84% 0.0059 285.9)",
+          "oklch(95% 0.0059 285.9)"
+        ]
+      },
+      "dark-surfaceMuted": {
+        "role": "neutral",
+        "displayName": "Campo grafite",
+        "tonalRamp": [
+          "oklch(15% 0.0075 285.9)",
+          "oklch(26% 0.0075 285.9)",
+          "oklch(38% 0.0075 285.9)",
+          "oklch(49% 0.0075 285.9)",
+          "oklch(61% 0.0075 285.9)",
+          "oklch(72% 0.0075 285.9)",
+          "oklch(84% 0.0075 285.9)",
+          "oklch(95% 0.0075 285.9)"
+        ]
+      },
+      "dark-text": {
+        "role": "neutral",
+        "displayName": "Texto principal · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.0013 286.4)",
+          "oklch(26% 0.0013 286.4)",
+          "oklch(38% 0.0013 286.4)",
+          "oklch(49% 0.0013 286.4)",
+          "oklch(61% 0.0013 286.4)",
+          "oklch(72% 0.0013 286.4)",
+          "oklch(84% 0.0013 286.4)",
+          "oklch(95% 0.0013 286.4)"
+        ]
+      },
+      "dark-textSecondary": {
+        "role": "neutral",
+        "displayName": "Texto de apoio · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.0098 286.2)",
+          "oklch(26% 0.0098 286.2)",
+          "oklch(38% 0.0098 286.2)",
+          "oklch(49% 0.0098 286.2)",
+          "oklch(61% 0.0098 286.2)",
+          "oklch(72% 0.0098 286.2)",
+          "oklch(84% 0.0098 286.2)",
+          "oklch(95% 0.0098 286.2)"
+        ]
+      },
+      "dark-textMuted": {
+        "role": "neutral",
+        "displayName": "Legenda · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.0118 286.1)",
+          "oklch(26% 0.0118 286.1)",
+          "oklch(38% 0.0118 286.1)",
+          "oklch(49% 0.0118 286.1)",
+          "oklch(61% 0.0118 286.1)",
+          "oklch(72% 0.0118 286.1)",
+          "oklch(84% 0.0118 286.1)",
+          "oklch(95% 0.0118 286.1)"
+        ]
+      },
+      "dark-border": {
+        "role": "neutral",
+        "displayName": "Divisor · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.0089 285.9)",
+          "oklch(26% 0.0089 285.9)",
+          "oklch(38% 0.0089 285.9)",
+          "oklch(49% 0.0089 285.9)",
+          "oklch(61% 0.0089 285.9)",
+          "oklch(72% 0.0089 285.9)",
+          "oklch(84% 0.0089 285.9)",
+          "oklch(95% 0.0089 285.9)"
+        ]
+      },
+      "dark-borderStrong": {
+        "role": "neutral",
+        "displayName": "Contorno forte · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.0154 285.9)",
+          "oklch(26% 0.0154 285.9)",
+          "oklch(38% 0.0154 285.9)",
+          "oklch(49% 0.0154 285.9)",
+          "oklch(61% 0.0154 285.9)",
+          "oklch(72% 0.0154 285.9)",
+          "oklch(84% 0.0154 285.9)",
+          "oklch(95% 0.0154 285.9)"
+        ]
+      },
+      "dark-success": {
+        "role": "tertiary",
+        "displayName": "Confirmação · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.1226 156.5)",
+          "oklch(26% 0.1226 156.5)",
+          "oklch(38% 0.1226 156.5)",
+          "oklch(49% 0.1226 156.5)",
+          "oklch(61% 0.1226 156.5)",
+          "oklch(72% 0.1226 156.5)",
+          "oklch(84% 0.1226 156.5)",
+          "oklch(95% 0.1226 156.5)"
+        ]
+      },
+      "dark-successSoft": {
+        "role": "tertiary",
+        "displayName": "Fundo de confirmação · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.0217 166.8)",
+          "oklch(26% 0.0217 166.8)",
+          "oklch(38% 0.0217 166.8)",
+          "oklch(49% 0.0217 166.8)",
+          "oklch(61% 0.0217 166.8)",
+          "oklch(72% 0.0217 166.8)",
+          "oklch(84% 0.0217 166.8)",
+          "oklch(95% 0.0217 166.8)"
+        ]
+      },
+      "dark-warning": {
+        "role": "tertiary",
+        "displayName": "Aviso · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.1399 80.1)",
+          "oklch(26% 0.1399 80.1)",
+          "oklch(38% 0.1399 80.1)",
+          "oklch(49% 0.1399 80.1)",
+          "oklch(61% 0.1399 80.1)",
+          "oklch(72% 0.1399 80.1)",
+          "oklch(84% 0.1399 80.1)",
+          "oklch(95% 0.1399 80.1)"
+        ]
+      },
+      "dark-warningSoft": {
+        "role": "tertiary",
+        "displayName": "Fundo de aviso · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.0242 74.7)",
+          "oklch(26% 0.0242 74.7)",
+          "oklch(38% 0.0242 74.7)",
+          "oklch(49% 0.0242 74.7)",
+          "oklch(61% 0.0242 74.7)",
+          "oklch(72% 0.0242 74.7)",
+          "oklch(84% 0.0242 74.7)",
+          "oklch(95% 0.0242 74.7)"
+        ]
+      },
+      "dark-danger": {
+        "role": "tertiary",
+        "displayName": "Erro ou risco · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.1626 21.9)",
+          "oklch(26% 0.1626 21.9)",
+          "oklch(38% 0.1626 21.9)",
+          "oklch(49% 0.1626 21.9)",
+          "oklch(61% 0.1626 21.9)",
+          "oklch(72% 0.1626 21.9)",
+          "oklch(84% 0.1626 21.9)",
+          "oklch(95% 0.1626 21.9)"
+        ]
+      },
+      "dark-dangerSoft": {
+        "role": "tertiary",
+        "displayName": "Fundo de erro · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.0275 11.5)",
+          "oklch(26% 0.0275 11.5)",
+          "oklch(38% 0.0275 11.5)",
+          "oklch(49% 0.0275 11.5)",
+          "oklch(61% 0.0275 11.5)",
+          "oklch(72% 0.0275 11.5)",
+          "oklch(84% 0.0275 11.5)",
+          "oklch(95% 0.0275 11.5)"
+        ]
+      },
+      "dark-info": {
+        "role": "tertiary",
+        "displayName": "Informação · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.1231 256.4)",
+          "oklch(26% 0.1231 256.4)",
+          "oklch(38% 0.1231 256.4)",
+          "oklch(49% 0.1231 256.4)",
+          "oklch(61% 0.1231 256.4)",
+          "oklch(72% 0.1231 256.4)",
+          "oklch(84% 0.1231 256.4)",
+          "oklch(95% 0.1231 256.4)"
+        ]
+      },
+      "dark-infoSoft": {
+        "role": "tertiary",
+        "displayName": "Fundo de informação · modo escuro",
+        "tonalRamp": [
+          "oklch(15% 0.0262 260.0)",
+          "oklch(26% 0.0262 260.0)",
+          "oklch(38% 0.0262 260.0)",
+          "oklch(49% 0.0262 260.0)",
+          "oklch(61% 0.0262 260.0)",
+          "oklch(72% 0.0262 260.0)",
+          "oklch(84% 0.0262 260.0)",
+          "oklch(95% 0.0262 260.0)"
+        ]
+      },
+      "dark-dock": {
+        "role": "primary",
+        "displayName": "Grafite da barra",
+        "tonalRamp": [
+          "oklch(15% 0.0059 285.9)",
+          "oklch(26% 0.0059 285.9)",
+          "oklch(38% 0.0059 285.9)",
+          "oklch(49% 0.0059 285.9)",
+          "oklch(61% 0.0059 285.9)",
+          "oklch(72% 0.0059 285.9)",
+          "oklch(84% 0.0059 285.9)",
+          "oklch(95% 0.0059 285.9)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Destaque",
+        "purpose": "Total de atendimentos e nome de protocolo."
+      },
+      "h1": {
+        "displayName": "Título da tela",
+        "purpose": "Identifica a vista atual."
+      },
+      "h2": {
+        "displayName": "Título em destaque",
+        "purpose": "Saudação e nome do ponto selecionado."
+      },
+      "h3": {
+        "displayName": "Título de seção",
+        "purpose": "Cabeçalhos de lista, nomes nos cartões e atalhos."
+      },
+      "body": {
+        "displayName": "Texto corrido",
+        "purpose": "Descrição da localização e instruções de leitura."
+      },
+      "bodyMedium": {
+        "displayName": "Resumo",
+        "purpose": "Linhas de navegação e valores do painel."
+      },
+      "caption": {
+        "displayName": "Legenda",
+        "purpose": "Fontes, horários e explicações breves."
+      },
+      "label": {
+        "displayName": "Rótulo",
+        "purpose": "Campos, períodos, filtros e ações de seção."
+      },
+      "micro": {
+        "displayName": "Anotação",
+        "purpose": "Datas de atividade e metadados compactos."
+      },
+      "button": {
+        "displayName": "Botão médio",
+        "purpose": "Rótulo de ação em uma linha."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sm",
+        "value": "0 2px 6px rgba(25,42,34,0.06)",
+        "purpose": "Cartões de agenda, pontos e protocolos. Elevação 2 no Android."
+      },
+      {
+        "name": "md",
+        "value": "0 6px 14px rgba(25,42,34,0.10)",
+        "purpose": "Mensagens temporárias. Elevação 4 no Android."
+      },
+      {
+        "name": "lg",
+        "value": "0 10px 20px rgba(13,22,18,0.18)",
+        "purpose": "Formulário de criação clínica. Elevação 8 no Android."
+      },
+      {
+        "name": "dock",
+        "value": "0 12px 22px rgba(10,20,16,0.16)",
+        "purpose": "Barra inferior. Elevação 12 no Android."
+      }
+    ],
+    "motion": [
+      {
+        "name": "enter",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Entradas. 250 ms em seletores e barra, 400 ms em avisos e painéis."
+      },
+      {
+        "name": "move",
+        "value": "cubic-bezier(0.65, 0, 0.35, 1)",
+        "purpose": "Deslocamentos e a onda do gráfico, em 500 ms."
+      },
+      {
+        "name": "press",
+        "value": "80ms",
+        "purpose": "Resposta ao toque. Soltar leva 150 ms."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "360px"
+      },
+      {
+        "name": "tablet",
+        "value": "600px"
+      },
+      {
+        "name": "desktop",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botão principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ação principal em uma superfície clara.",
+      "html": "<button type=\"button\" class=\"ds-button-primary\">Ver outra face</button>",
+      "css": ".ds-button-primary { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:11px 16px; background:#3C6B1C; color:#FFFFFF; border:0; border-radius:14px; font:800 14px Nunito,sans-serif; cursor:pointer } .ds-button-primary:hover { opacity:.94 } .ds-button-primary:focus-visible { outline:2px solid #3C6B1C; outline-offset:3px } .ds-button-primary:active { opacity:.85 } .ds-button-primary:disabled { opacity:.55; cursor:default }"
+    },
+    {
+      "name": "Botão verde-floresta",
+      "kind": "button",
+      "refersTo": "button-forest",
+      "description": "Acesso aos detalhes do ponto selecionado.",
+      "html": "<button type=\"button\" class=\"ds-button-forest\">Abrir ficha e fontes</button>",
+      "css": ".ds-button-forest { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:11px 16px; background:#17352B; color:#FFFFFF; border:0; border-radius:14px; font:800 14px Nunito,sans-serif; cursor:pointer } .ds-button-forest:hover { opacity:.94 } .ds-button-forest:focus-visible { outline:2px solid #3C6B1C; outline-offset:3px } .ds-button-forest:active { opacity:.85 } .ds-button-forest:disabled { opacity:.55; cursor:default }"
+    },
+    {
+      "name": "Botão secundário",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Ação complementar em um cartão de agenda.",
+      "html": "<button type=\"button\" class=\"ds-button-secondary\">Confirmar</button>",
+      "css": ".ds-button-secondary { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:11px 16px; background:#EDF7DC; color:#17352B; border:0; border-radius:14px; font:800 14px Nunito,sans-serif; cursor:pointer } .ds-button-secondary:hover { opacity:.94 } .ds-button-secondary:focus-visible { outline:2px solid #3C6B1C; outline-offset:3px } .ds-button-secondary:active { opacity:.85 } .ds-button-secondary:disabled { opacity:.55; cursor:default }"
+    },
+    {
+      "name": "Botão com contorno",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Alternativa com contorno em uma lista filtrada.",
+      "html": "<button type=\"button\" class=\"ds-button-outline\">Limpar filtros</button>",
+      "css": ".ds-button-outline { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:11px 16px; background:transparent; color:#14241D; border:1px solid #CDD7CF; border-radius:14px; font:800 14px Nunito,sans-serif; cursor:pointer } .ds-button-outline:hover { opacity:.94 } .ds-button-outline:focus-visible { outline:2px solid #3C6B1C; outline-offset:3px } .ds-button-outline:active { opacity:.85 } .ds-button-outline:disabled { opacity:.55; cursor:default }"
+    },
+    {
+      "name": "Botão sem fundo",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Ação discreta ao lado dos filtros.",
+      "html": "<button type=\"button\" class=\"ds-button-ghost\">Limpar</button>",
+      "css": ".ds-button-ghost { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:11px 16px; background:transparent; color:#14241D; border:0; border-radius:14px; font:800 14px Nunito,sans-serif; cursor:pointer } .ds-button-ghost:hover { opacity:.94 } .ds-button-ghost:focus-visible { outline:2px solid #3C6B1C; outline-offset:3px } .ds-button-ghost:active { opacity:.85 } .ds-button-ghost:disabled { opacity:.55; cursor:default }"
+    },
+    {
+      "name": "Botão de atenção",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Encerramento da sessão da conta.",
+      "html": "<button type=\"button\" class=\"ds-button-danger\">Sair com segurança</button>",
+      "css": ".ds-button-danger { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:11px 16px; background:#A63A3A; color:#FFFFFF; border:0; border-radius:14px; font:800 14px Nunito,sans-serif; cursor:pointer } .ds-button-danger:hover { opacity:.94 } .ds-button-danger:focus-visible { outline:2px solid #3C6B1C; outline-offset:3px } .ds-button-danger:active { opacity:.85 } .ds-button-danger:disabled { opacity:.55; cursor:default }"
+    },
+    {
+      "name": "Busca no atlas",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Procura um ponto pelo nome ou código.",
+      "html": "<label class=\"ds-search\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/></svg><input type=\"search\" placeholder=\"Buscar ponto ou código\" aria-label=\"Buscar ponto ou código\"></label>",
+      "css": ".ds-search { display:flex; gap:8px; align-items:center; min-height:46px; padding:0 12px; background:#FFF; color:#5C6C64; border:1px solid #E7ECE7; border-radius:14px } .ds-search input { min-width:0; flex:1; padding:8px 0; font:400 15px Nunito,sans-serif; color:#14241D; background:transparent; border:0 } .ds-search input::placeholder { color:#5C6C64; opacity:1 } .ds-search:hover { border-color:#CDD7CF } .ds-search:focus-within { border-color:#3C6B1C } .ds-search input:focus-visible { outline:0 } .ds-search:has(input[aria-invalid=true]) { border-color:#A63A3A }"
+    },
+    {
+      "name": "Filtros de protocolo",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Mostra a categoria selecionada e uma opção disponível.",
+      "html": "<div class=\"ds-categories\"><button type=\"button\" aria-pressed=\"true\">Todas</button><button type=\"button\" aria-pressed=\"false\">Sono</button></div>",
+      "css": ".ds-categories { display:flex; flex-wrap:wrap; gap:8px } .ds-categories button { min-height:40px; padding:7px 13px; border-radius:999px; font:700 13px/18px Nunito,sans-serif; letter-spacing:.1px; border:1px solid #E7ECE7; color:#44564E; background:#FFF; cursor:pointer } .ds-categories button[aria-pressed=true] { background:#17352B; color:#FFF; border-color:#17352B } .ds-categories button:hover { border-color:#3C6B1C } .ds-categories button:focus-visible { outline:2px solid #3C6B1C; outline-offset:3px } .ds-categories button:active { opacity:.85 }"
+    },
+    {
+      "name": "Ponto do atlas",
+      "kind": "card",
+      "refersTo": "card-point",
+      "description": "Relaciona o código do mapa ao nome do ponto e à sua região.",
+      "html": "<button type=\"button\" class=\"ds-point\"><span class=\"ds-code\">TF4</span><span class=\"ds-row\">Shen Men<small>Fossa Triangular</small></span><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"m9 18 6-6-6-6\"/></svg></button>",
+      "css": ".ds-point { display:flex; align-items:center; gap:12px; padding:14px; width:100%; border-radius:18px; border:0; background:#FFF; color:#5C6C64; box-shadow:0 2px 6px rgba(25,42,34,0.06); text-align:left; cursor:pointer } .ds-point .ds-code { font:700 12px Nunito,sans-serif; padding:4px 9px; background:#EDF7DC; color:#17352B; border-radius:999px } .ds-point .ds-row { flex:1; font:700 17px/23px Nunito,sans-serif; color:#14241D } .ds-point small { display:block; color:#5C6C64; font:400 13px/18px Nunito,sans-serif } .ds-point:hover svg { color:#3C6B1C } .ds-point:focus-visible { outline:2px solid #3C6B1C; outline-offset:3px } .ds-point:active { transform:scale(.992); opacity:.92 }"
+    },
+    {
+      "name": "Barra inferior",
+      "kind": "nav",
+      "refersTo": "dock",
+      "description": "Destaca o Atlas entre os cinco destinos do aplicativo.",
+      "html": "<nav class=\"ds-dock\" role=\"tablist\" aria-label=\"Navegação principal\"><button role=\"tab\" type=\"button\" aria-label=\"Início\" aria-selected=\"false\"><svg width=\"23\" height=\"23\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.95\"><path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/></svg></button><button role=\"tab\" type=\"button\" aria-label=\"Atlas\" aria-selected=\"true\"><svg width=\"23\" height=\"23\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.45\"><path d=\"M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0\"/><path d=\"M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4\"/></svg></button><button role=\"tab\" type=\"button\" aria-label=\"Pacientes\" aria-selected=\"false\"><svg width=\"23\" height=\"23\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.95\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><path d=\"M16 3.128a4 4 0 0 1 0 7.744\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/></svg></button><button role=\"tab\" type=\"button\" aria-label=\"Protocolos\" aria-selected=\"false\"><svg width=\"23\" height=\"23\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.95\"><path d=\"M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2\"/><path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20\"/></svg></button><button role=\"tab\" type=\"button\" aria-label=\"Perfil\" aria-selected=\"false\"><svg width=\"23\" height=\"23\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.95\"><path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\"/><circle cx=\"12\" cy=\"7\" r=\"4\"/></svg></button></nav>",
+      "css": ".ds-dock { display:flex; padding:0 8px; border:1px solid rgba(255,255,255,.09); max-width:412px; height:68px; margin-inline:auto; background:#17352B; border-radius:24px; box-shadow:0 12px 22px rgba(10,20,16,0.16) } .ds-dock button { display:grid; place-items:center; position:relative; flex:1; padding:0; border:0; border-radius:22px; background:transparent; color:rgba(255,255,255,.63); cursor:pointer } .ds-dock button:hover { color:rgba(255,255,255,.78) } .ds-dock button:focus-visible { outline:2px solid #B5F04A; outline-offset:-4px } .ds-dock button[aria-selected=true] { color:white } .ds-dock button[aria-selected=true]::before { content:''; position:absolute; inset-block:7px; width:min(52px,calc(100% - 4px)); border-radius:22px; background:rgba(255,255,255,.11); border:1px solid rgba(255,255,255,.06) } .ds-dock button[aria-selected=true]::after { content:''; position:absolute; bottom:9px; width:17px; height:3.5px; background:#B5F04A; border-radius:999px } .ds-dock button[aria-selected=true] svg { transform:translateY(-2px) scale(1.08) } .ds-dock svg { transition:scale 90ms } .ds-dock button:active svg { scale:.88 }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Atlas de bolso",
+    "overview": "O Auriponto aproxima duas tarefas que cabem no intervalo entre atendimentos. A pessoa confere a agenda e abre o mapa da orelha em um toque. O cabeçalho verde-floresta identifica a tela, e o verde-lima guia o olhar até o período, a aba ou o atalho em destaque.\n\nA marca desenha o pavilhão auricular com dois traços arredondados e um ponto. No atlas, o desenho ganha volume com tons de pele e linhas finas que ligam a anatomia aos códigos nas margens. Os mesmos códigos reaparecem na lista e na ficha, para que a pessoa possa passar da imagem ao texto sem perder a referência.",
+    "keyCharacteristics": [
+      "Cabeçalho curvo com faixa diagonal perfurada no canto direito.",
+      "Nunito em títulos, dados, códigos e controles.",
+      "Curva lima com marcadores que distinguem os períodos com atendimentos.",
+      "Cartões claros de leitura rápida e barra inferior escura com cinco destinos."
+    ],
+    "rules": [
+      {
+        "name": "The Lime Rule",
+        "body": "Sobre fundo lima, use a tinta escura de `ink`. Sobre o verde-floresta, use o lima para traçar a curva e sublinhar a aba ativa.",
+        "section": "colors"
+      },
+      {
+        "name": "The Nunito Rule",
+        "body": "Mantenha o nome em destaque e a descrição em peso regular. Nos cartões do atlas, deixe o código à vista mesmo quando o nome ocupar mais de uma linha.",
+        "section": "typography"
+      },
+      {
+        "name": "The Card Rule",
+        "body": "Escolha a sombra leve para destacar um cartão ou a borda fina para delimitar sua versão plana.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do — Mostre o lado e a face durante a consulta ao mapa.",
+      "Do — Repita na ficha o código do ponto escolhido e identifique a fonte.",
+      "Do — Preserve o nome acessível e o estado selecionado de cada destino da barra."
+    ],
+    "donts": [
+      "Don't — Não misture pontos das escolas chinesa e francesa na mesma vista.",
+      "Don't — Não use apenas a cor para indicar profundidade ou revisão pendente.",
+      "Don't — Não apresente uma posição ilustrada como validação clínica."
+    ]
+  }
+}

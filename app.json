@@ -1,25 +1,59 @@
 {
   "expo": {
-    "name": "auri-app",
+    "name": "Auriponto",
     "slug": "auri-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "icon": "./assets/images/icon.png",
+    "scheme": [
+      "auriponto",
+      "auri"
+    ],
+    "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.auri.auriculotherapy",
+      "infoPlist": {
+        "NSCameraUsageDescription": "O Auriponto utiliza a câmera apenas quando você deseja registrar fotografias auriculares opcionais com consentimento do paciente.",
+        "NSPhotoLibraryUsageDescription": "O Auriponto acessa a galeria apenas para anexar fotografias auriculares ou documentos autorizados pelo paciente."
+      }
     },
     "android": {
+      "package": "com.auri.auriculotherapy",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#17352B",
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "monochromeImage": "./assets/images/monochrome.png"
       },
+      "allowBackup": false,
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Auriponto • Atlas auricular"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 100,
+          "backgroundColor": "#17352B"
+        }
+      ],
+      "expo-font",
+      "expo-secure-store",
+      "expo-sharing",
+      "expo-localization",
+      "expo-image-picker",
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": false
     }
   }
 }
